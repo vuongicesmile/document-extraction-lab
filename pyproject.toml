@@ -11,6 +11,8 @@ dependencies = [
   "reportlab>=4,<5",
   "python-dotenv>=1,<2",
   "chart-extraction-mcp",
+  # %pip trong notebook cần pip trong chính môi trường kernel.
+  "pip>=26.3",
 ]
 
 [tool.uv.sources]

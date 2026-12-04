@@ -51,3 +51,11 @@ uv run jupyter nbconvert --execute --to notebook notebooks/01_nested_tables.ipyn
 ```
 
 Notebook nguồn được commit không có outputs để tránh đưa dữ liệu PDF riêng lên GitHub.
+
+## Cài thêm package trong notebook
+
+Môi trường có sẵn `pip` để dùng `%pip install ten-package` trong cell. Nếu package đã được import, chọn Kernel → Restart Kernel rồi chạy lại cell.
+
+Để dependency được giữ khi chạy lại `uv sync` và dùng trên máy khác, thêm từ terminal tại root repo bằng `uv add ten-package`, rồi commit `pyproject.toml` và `uv.lock`. Package chỉ cài qua `%pip` có thể bị gỡ trong lần `uv sync` tiếp theo.
+
+Nếu checkout cũ báo `No module named pip`, cập nhật repo rồi chạy `uv sync --locked`.
