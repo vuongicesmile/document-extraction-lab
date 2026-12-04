@@ -1,0 +1,18 @@
+[project]
+name = "document-extraction-lab"
+version = "0.1.0"
+description = "JupyterLab workspace for PDF charts and nested table extraction"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "jupyterlab>=4.4,<5",
+  "ipykernel>=6,<8",
+  "nbconvert>=7,<8",
+  "pandas>=2.2,<3",
+  "reportlab>=4,<5",
+  "python-dotenv>=1,<2",
+  "chart-extraction-mcp",
+]
+
+[tool.uv.sources]
+# Pin engine đã kiểm thử bảng lồng để clone repo vẫn chạy đúng phiên bản.
+chart-extraction-mcp = { git = "https://github.com/vuongicesmile/chart-extraction-mcp.git", rev = "843d4b2" }
